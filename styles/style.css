@@ -1,0 +1,118 @@
+ .topbar {
+      background-color: #ea5a88;
+      display: flex;
+      justify-content: end;
+    }
+    .topbar span {
+      margin-right: 1rem;
+    }
+
+    .banner {
+      display: flex;
+    }
+    .bannerleftsec {
+      width: 50%;
+      padding: 7rem;
+    }
+    .bannerrightsec {
+      width: 50%;
+    }
+    .bannerrightsec img {
+      border-radius: 1rem;
+      margin: 1rem;
+    }
+    .anothersec img {
+      border-radius: 1rem;
+      margin: 1rem;
+      width: 90%;
+    }
+
+    .btn {
+      background-color: #ea5a88;
+      color: white;
+    }
+
+    .sectionheading {
+      display: flex;
+      justify-content: center;
+      font-size: 2rem;
+      letter-spacing: 0.2rem;
+      margin: 2rem;
+    }
+
+    .sectionheadingpara {
+      display: flex;
+      justify-content: center;
+      margin: 1rem;
+      text-align: center;
+      padding: 0 12rem;
+    }
+
+    /* ✅ Swiper styles */
+    .swiper {
+      width: 100%;
+      margin: 40px 0;
+      padding: 45px 0;
+    }
+    .swiper-slide {
+      opacity: 0.4;
+      overflow: hidden;
+      transition: .7s;
+    }
+    .swiper-slide img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    .swiper-slide-active {
+      opacity: 1;
+      z-index: 1;
+      transform: scale(1.5);
+    }
+
+    #pills-tab {
+      display: flex;
+      justify-content: center;
+    }
+    #pills-tab button {
+      background-color: #ea5a88;
+      color: white;
+      margin: 1rem;
+    }
+
+    .visionsuccess {
+      background-image: radial-gradient(#c15d7d5e, #ec5b898a), url("/assets/img/images.jpg");
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+    .visionsuccess h1,
+    .visionsuccess p {
+      color: #fff;
+    }
+
+    .growsec {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @media only screen and (max-width: 900px){
+      .banner {
+        flex-direction: column;
+      }
+      .bannerleftsec {
+        width: 100%;
+        padding: 3rem;
+      }
+      .bannerrightsec {
+        width: 100%;
+        text-align: center;
+      }
+      .sectionheading {
+        font-size: 1.2rem;
+      }
+      .sectionheadingpara {
+        padding: 1rem 3rem;
+      }
+    }
